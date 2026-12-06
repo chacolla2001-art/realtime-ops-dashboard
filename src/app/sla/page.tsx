@@ -30,7 +30,7 @@ export default function SLAPage() {
   }, []);
 
   if (!data) {
-    return <div className="flex items-center justify-center min-h-[50vh]"><div className="animate-spin w-8 h-8 border-4 border-emerald-500 border-t-transparent rounded-full" /></div>;
+    return <div className="flex items-center justify-center min-h-[50vh]"><div className="animate-spin w-8 h-8 border-4 border-brand-500 border-t-transparent rounded-full" /></div>;
   }
 
   const complianceColor = data.compliancePercent >= 95 ? "#22c55e" : data.compliancePercent >= 80 ? "#eab308" : "#ef4444";
@@ -38,7 +38,7 @@ export default function SLAPage() {
   return (
     <div className="max-w-6xl mx-auto px-4 py-8">
       <div className="flex items-center gap-3 mb-6">
-        <HiShieldCheck className="w-6 h-6 text-emerald-400" />
+        <HiShieldCheck className="w-6 h-6 text-brand-400" />
         <h1 className="text-2xl font-bold text-white">SLA Tracking</h1>
       </div>
 
@@ -96,7 +96,7 @@ export default function SLAPage() {
                 {
                   label: "Promedio (h)",
                   data: Object.values(data.bySeverity).map((s) => s.avgResolutionH),
-                  backgroundColor: "#6366f1",
+                  backgroundColor: "#d3ad56",
                   borderRadius: 4,
                 },
                 {

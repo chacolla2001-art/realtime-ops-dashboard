@@ -80,11 +80,11 @@ export default function DashboardPage() {
 
       {/* Quick Actions */}
       <div className="flex gap-3 mb-6">
-        <Link href="/incidents/new" className="flex items-center gap-2 bg-emerald-600 text-white px-4 py-2 rounded-lg hover:bg-emerald-700 transition text-sm">
+        <Link href="/incidents/new" className="flex items-center gap-2 bg-brand-600 text-white px-4 py-2 rounded-lg hover:bg-brand-700 transition text-sm">
           <HiPlusCircle className="w-4 h-4" /> Nueva Incidencia
         </Link>
         <Link href="/alerts" className="flex items-center gap-2 bg-gray-700 text-gray-200 px-4 py-2 rounded-lg hover:bg-gray-600 transition text-sm">
-          <HiBell className="w-4 h-4" /> Alertas {alertCount > 0 && <span className="bg-emerald-600 text-white text-xs px-1.5 rounded-full">{alertCount}</span>}
+          <HiBell className="w-4 h-4" /> Alertas {alertCount > 0 && <span className="bg-brand-600 text-white text-xs px-1.5 rounded-full">{alertCount}</span>}
         </Link>
         <a href="/api/export" className="flex items-center gap-2 bg-gray-700 text-gray-200 px-4 py-2 rounded-lg hover:bg-gray-600 transition text-sm">
           <HiArrowDownTray className="w-4 h-4" /> Exportar CSV
@@ -137,7 +137,7 @@ export default function DashboardPage() {
         <div className="bg-gray-800 rounded-xl border border-gray-700 p-5">
           <div className="flex items-center justify-between mb-4">
             <h2 className="text-sm font-semibold text-gray-300">Actividad Reciente</h2>
-            <Link href="/activity" className="text-xs text-emerald-400 hover:underline">Ver todo</Link>
+            <Link href="/activity" className="text-xs text-brand-400 hover:underline">Ver todo</Link>
           </div>
           <div className="space-y-3">
             {activities.length === 0 ? (

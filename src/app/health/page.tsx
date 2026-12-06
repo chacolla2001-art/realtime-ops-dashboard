@@ -31,7 +31,7 @@ export default function HealthPage() {
   }, []);
 
   if (!data) {
-    return <div className="flex items-center justify-center min-h-[50vh]"><div className="animate-spin w-8 h-8 border-4 border-emerald-500 border-t-transparent rounded-full" /></div>;
+    return <div className="flex items-center justify-center min-h-[50vh]"><div className="animate-spin w-8 h-8 border-4 border-brand-500 border-t-transparent rounded-full" /></div>;
   }
 
   const status = statusConfig[data.overallStatus];
@@ -40,7 +40,7 @@ export default function HealthPage() {
   return (
     <div className="max-w-6xl mx-auto px-4 py-8">
       <div className="flex items-center gap-3 mb-6">
-        <HiServerStack className="w-6 h-6 text-emerald-400" />
+        <HiServerStack className="w-6 h-6 text-brand-400" />
         <h1 className="text-2xl font-bold text-white">Estado del Sistema</h1>
       </div>
 
@@ -89,7 +89,7 @@ export default function HealthPage() {
               datasets: [{
                 label: "ms",
                 data: data.responseTimeline.map((d) => d.ms),
-                borderColor: "#10b981",
+                borderColor: "#c8992d",
                 backgroundColor: "rgba(16,185,129,0.1)",
                 fill: true,
                 tension: 0.3,
@@ -117,7 +117,7 @@ export default function HealthPage() {
                 {
                   label: "Total",
                   data: data.impactTimeline.map((d) => d.incidents),
-                  borderColor: "#6366f1",
+                  borderColor: "#d3ad56",
                   backgroundColor: "rgba(99,102,241,0.1)",
                   fill: true,
                   tension: 0.3,

@@ -27,7 +27,7 @@ export default function AdminIncidentsPage() {
 
       <div className="flex gap-2 mb-4">
         {["all", "open", "in_progress", "resolved", "closed"].map((s) => (
-          <button key={s} onClick={() => setFilter(s)} className={`text-xs px-3 py-1.5 rounded-full transition ${filter === s ? "bg-emerald-600 text-white" : "bg-gray-800 text-gray-400 hover:bg-gray-700"}`}>
+          <button key={s} onClick={() => setFilter(s)} className={`text-xs px-3 py-1.5 rounded-full transition ${filter === s ? "bg-brand-600 text-white" : "bg-gray-800 text-gray-400 hover:bg-gray-700"}`}>
             {s === "all" ? "Todas" : statusLabels[s] || s} ({s === "all" ? incidents.length : incidents.filter((i) => i.status === s).length})
           </button>
         ))}

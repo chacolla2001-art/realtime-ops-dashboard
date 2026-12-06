@@ -106,7 +106,7 @@ export default function IncidentDetailPage() {
   if (loading) {
     return (
       <div className="flex items-center justify-center min-h-[50vh]">
-        <div className="animate-spin w-8 h-8 border-4 border-emerald-500 border-t-transparent rounded-full" />
+        <div className="animate-spin w-8 h-8 border-4 border-brand-500 border-t-transparent rounded-full" />
       </div>
     );
   }
@@ -115,7 +115,7 @@ export default function IncidentDetailPage() {
     return (
       <div className="max-w-4xl mx-auto px-4 py-16 text-center">
         <p className="text-gray-400 text-lg">Incidencia no encontrada</p>
-        <Link href="/incidents" className="text-emerald-400 hover:underline mt-4 inline-block">Volver a incidencias</Link>
+        <Link href="/incidents" className="text-brand-400 hover:underline mt-4 inline-block">Volver a incidencias</Link>
       </div>
     );
   }
@@ -132,7 +132,7 @@ export default function IncidentDetailPage() {
 
   return (
     <div className="max-w-4xl mx-auto px-4 py-8">
-      <Link href="/incidents" className="inline-flex items-center gap-2 text-gray-400 hover:text-emerald-400 transition mb-6">
+      <Link href="/incidents" className="inline-flex items-center gap-2 text-gray-400 hover:text-brand-400 transition mb-6">
         <HiArrowLeft className="w-4 h-4" /> Volver a incidencias
       </Link>
 
@@ -151,7 +151,7 @@ export default function IncidentDetailPage() {
           </div>
           <button
             onClick={() => editing ? handleSave() : setEditing(true)}
-            className="flex items-center gap-1 text-sm bg-emerald-600 text-white px-3 py-1.5 rounded-lg hover:bg-emerald-700 transition ml-4"
+            className="flex items-center gap-1 text-sm bg-brand-600 text-white px-3 py-1.5 rounded-lg hover:bg-brand-700 transition ml-4"
           >
             {editing ? <><HiCheck className="w-4 h-4" /> Guardar</> : <><HiPencilSquare className="w-4 h-4" /> Editar</>}
           </button>
@@ -242,7 +242,7 @@ export default function IncidentDetailPage() {
         <div className="space-y-4">
           {timeline.map((t, i) => (
             <div key={i} className="flex items-start gap-3">
-              <div className="w-8 h-8 rounded-full bg-gray-700 flex items-center justify-center text-emerald-400 flex-shrink-0">
+              <div className="w-8 h-8 rounded-full bg-gray-700 flex items-center justify-center text-brand-400 flex-shrink-0">
                 {t.icon}
               </div>
               <div>
@@ -267,7 +267,7 @@ export default function IncidentDetailPage() {
             placeholder="Agregar un comentario..."
             className="flex-1 bg-gray-700 border border-gray-600 text-gray-200 rounded-lg px-3 py-2 text-sm"
           />
-          <button onClick={addComment} className="bg-emerald-600 text-white px-4 py-2 rounded-lg hover:bg-emerald-700 transition text-sm">
+          <button onClick={addComment} className="bg-brand-600 text-white px-4 py-2 rounded-lg hover:bg-brand-700 transition text-sm">
             Enviar
           </button>
         </div>

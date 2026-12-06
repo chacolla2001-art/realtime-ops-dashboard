@@ -81,12 +81,12 @@ export default function AlertsPage() {
     <div className="max-w-5xl mx-auto px-4 py-8">
       <div className="flex items-center justify-between mb-6">
         <div className="flex items-center gap-3">
-          <HiBell className="w-6 h-6 text-emerald-400" />
+          <HiBell className="w-6 h-6 text-brand-400" />
           <h1 className="text-2xl font-bold text-white">Alertas</h1>
         </div>
         <button
           onClick={() => setShowForm(!showForm)}
-          className="flex items-center gap-2 bg-emerald-600 text-white px-4 py-2 rounded-lg hover:bg-emerald-700 transition text-sm"
+          className="flex items-center gap-2 bg-brand-600 text-white px-4 py-2 rounded-lg hover:bg-brand-700 transition text-sm"
         >
           <HiPlusCircle className="w-4 h-4" /> Nueva Alerta
         </button>
@@ -134,7 +134,7 @@ export default function AlertsPage() {
           </div>
           <div className="flex justify-end gap-2 mt-4">
             <button type="button" onClick={() => setShowForm(false)} className="text-gray-400 hover:text-gray-200 text-sm px-4 py-2">Cancelar</button>
-            <button type="submit" className="bg-emerald-600 text-white px-4 py-2 rounded-lg hover:bg-emerald-700 transition text-sm">Crear</button>
+            <button type="submit" className="bg-brand-600 text-white px-4 py-2 rounded-lg hover:bg-brand-700 transition text-sm">Crear</button>
           </div>
         </form>
       )}
@@ -164,7 +164,7 @@ export default function AlertsPage() {
                 </span>
                 <button
                   onClick={() => toggleEnabled(alert._id, alert.enabled)}
-                  className={`relative w-10 h-5 rounded-full transition ${alert.enabled ? "bg-emerald-600" : "bg-gray-600"}`}
+                  className={`relative w-10 h-5 rounded-full transition ${alert.enabled ? "bg-brand-600" : "bg-gray-600"}`}
                 >
                   <span className={`absolute top-0.5 w-4 h-4 rounded-full bg-white transition-transform ${alert.enabled ? "left-5" : "left-0.5"}`} />
                 </button>

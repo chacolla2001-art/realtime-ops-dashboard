@@ -41,7 +41,7 @@ export default function AdminUsersPage() {
     <div>
       <div className="flex items-center justify-between mb-6">
         <h1 className="text-2xl font-bold text-white">Gestión de Usuarios</h1>
-        <button onClick={() => setShowCreate(!showCreate)} className="bg-emerald-600 text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-emerald-700 transition">+ Nuevo Usuario</button>
+        <button onClick={() => setShowCreate(!showCreate)} className="bg-brand-600 text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-brand-700 transition">+ Nuevo Usuario</button>
       </div>
 
       {showCreate && (
@@ -49,17 +49,17 @@ export default function AdminUsersPage() {
           <h2 className="font-semibold text-white mb-3">Crear Usuario</h2>
           {error && <div className="bg-red-900/50 text-red-300 text-sm rounded-lg px-4 py-2 mb-3">{error}</div>}
           <div className="grid sm:grid-cols-2 gap-3">
-            <input value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} placeholder="Nombre" className="bg-gray-700 border border-gray-600 text-white rounded-lg px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-emerald-500 placeholder-gray-500" />
-            <input value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })} placeholder="Email" type="email" className="bg-gray-700 border border-gray-600 text-white rounded-lg px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-emerald-500 placeholder-gray-500" />
-            <input value={form.password} onChange={(e) => setForm({ ...form, password: e.target.value })} placeholder="Contraseña" type="password" className="bg-gray-700 border border-gray-600 text-white rounded-lg px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-emerald-500 placeholder-gray-500" />
-            <select value={form.role} onChange={(e) => setForm({ ...form, role: e.target.value })} className="bg-gray-700 border border-gray-600 text-white rounded-lg px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-emerald-500">
+            <input value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} placeholder="Nombre" className="bg-gray-700 border border-gray-600 text-white rounded-lg px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-brand-500 placeholder-gray-500" />
+            <input value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })} placeholder="Email" type="email" className="bg-gray-700 border border-gray-600 text-white rounded-lg px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-brand-500 placeholder-gray-500" />
+            <input value={form.password} onChange={(e) => setForm({ ...form, password: e.target.value })} placeholder="Contraseña" type="password" className="bg-gray-700 border border-gray-600 text-white rounded-lg px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-brand-500 placeholder-gray-500" />
+            <select value={form.role} onChange={(e) => setForm({ ...form, role: e.target.value })} className="bg-gray-700 border border-gray-600 text-white rounded-lg px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-brand-500">
               <option value="viewer">Viewer</option>
               <option value="operator">Operator</option>
               <option value="admin">Admin</option>
             </select>
           </div>
           <div className="flex gap-2 mt-3">
-            <button onClick={createUser} className="bg-emerald-600 text-white px-4 py-2 rounded-lg text-sm hover:bg-emerald-700">Crear</button>
+            <button onClick={createUser} className="bg-brand-600 text-white px-4 py-2 rounded-lg text-sm hover:bg-brand-700">Crear</button>
             <button onClick={() => setShowCreate(false)} className="border border-gray-600 text-gray-300 px-4 py-2 rounded-lg text-sm hover:bg-gray-700">Cancelar</button>
           </div>
         </div>

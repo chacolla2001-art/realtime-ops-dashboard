@@ -31,7 +31,7 @@ export default function SettingsPage() {
   return (
     <div className="max-w-3xl mx-auto px-4 py-8">
       <div className="flex items-center gap-3 mb-6">
-        <HiCog6Tooth className="w-6 h-6 text-emerald-400" />
+        <HiCog6Tooth className="w-6 h-6 text-brand-400" />
         <h1 className="text-2xl font-bold text-white">Configuración</h1>
       </div>
 
@@ -73,7 +73,7 @@ export default function SettingsPage() {
               <button
                 onClick={() => setSettings({ ...settings, theme: "dark" })}
                 className={`flex items-center gap-2 px-4 py-2 rounded-lg text-sm transition ${
-                  settings.theme === "dark" ? "bg-emerald-600 text-white" : "bg-gray-700 text-gray-300 hover:bg-gray-600"
+                  settings.theme === "dark" ? "bg-brand-600 text-white" : "bg-gray-700 text-gray-300 hover:bg-gray-600"
                 }`}
               >
                 <HiMoon className="w-4 h-4" /> Oscuro
@@ -81,7 +81,7 @@ export default function SettingsPage() {
               <button
                 onClick={() => setSettings({ ...settings, theme: "light" })}
                 className={`flex items-center gap-2 px-4 py-2 rounded-lg text-sm transition ${
-                  settings.theme === "light" ? "bg-emerald-600 text-white" : "bg-gray-700 text-gray-300 hover:bg-gray-600"
+                  settings.theme === "light" ? "bg-brand-600 text-white" : "bg-gray-700 text-gray-300 hover:bg-gray-600"
                 }`}
               >
                 <HiSun className="w-4 h-4" /> Claro
@@ -108,7 +108,7 @@ export default function SettingsPage() {
               <span className="text-sm text-gray-300">{item.label}</span>
               <button
                 onClick={() => setSettings({ ...settings, [item.key]: !settings[item.key] })}
-                className={`relative w-10 h-5 rounded-full transition ${settings[item.key] ? "bg-emerald-600" : "bg-gray-600"}`}
+                className={`relative w-10 h-5 rounded-full transition ${settings[item.key] ? "bg-brand-600" : "bg-gray-600"}`}
               >
                 <span className={`absolute top-0.5 w-4 h-4 rounded-full bg-white transition-transform ${settings[item.key] ? "left-5" : "left-0.5"}`} />
               </button>
@@ -152,7 +152,7 @@ export default function SettingsPage() {
       <div className="flex justify-end">
         <button
           onClick={handleSave}
-          className="bg-emerald-600 text-white px-6 py-2.5 rounded-lg hover:bg-emerald-700 transition text-sm font-medium"
+          className="bg-brand-600 text-white px-6 py-2.5 rounded-lg hover:bg-brand-700 transition text-sm font-medium"
         >
           Guardar Configuración
         </button>

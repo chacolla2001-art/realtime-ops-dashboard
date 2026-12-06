@@ -47,20 +47,20 @@ export default function NotificationsPage() {
   const unreadCount = notifications.filter((n) => !n.read).length;
 
   if (loading) {
-    return <div className="flex items-center justify-center min-h-[50vh]"><div className="animate-spin w-8 h-8 border-4 border-emerald-500 border-t-transparent rounded-full" /></div>;
+    return <div className="flex items-center justify-center min-h-[50vh]"><div className="animate-spin w-8 h-8 border-4 border-brand-500 border-t-transparent rounded-full" /></div>;
   }
 
   return (
     <div className="max-w-4xl mx-auto px-4 py-8">
       <div className="flex items-center justify-between mb-6">
         <div className="flex items-center gap-3">
-          <HiBell className="w-6 h-6 text-emerald-400" />
+          <HiBell className="w-6 h-6 text-brand-400" />
           <h1 className="text-2xl font-bold text-white">Notificaciones</h1>
           {unreadCount > 0 && (
             <span className="bg-red-500 text-white text-xs font-bold px-2 py-0.5 rounded-full">{unreadCount}</span>
           )}
         </div>
-        <button onClick={markAllRead} className="text-sm text-emerald-400 hover:text-emerald-300 transition flex items-center gap-1">
+        <button onClick={markAllRead} className="text-sm text-brand-400 hover:text-brand-300 transition flex items-center gap-1">
           <HiCheck className="w-4 h-4" /> Marcar todo como leído
         </button>
       </div>
@@ -77,7 +77,7 @@ export default function NotificationsPage() {
             key={f.value}
             onClick={() => setFilter(f.value)}
             className={`px-3 py-1.5 rounded-lg text-sm transition ${
-              filter === f.value ? "bg-emerald-600 text-white" : "bg-gray-800 text-gray-300 hover:bg-gray-700"
+              filter === f.value ? "bg-brand-600 text-white" : "bg-gray-800 text-gray-300 hover:bg-gray-700"
             }`}
           >
             {f.label}
@@ -109,7 +109,7 @@ export default function NotificationsPage() {
                 <p className="text-xs text-gray-500 mt-0.5">{n.message}</p>
                 <p className="text-xs text-gray-600 mt-1">{new Date(n.createdAt).toLocaleString("es")}</p>
               </div>
-              {!n.read && <div className="w-2 h-2 rounded-full bg-emerald-400 flex-shrink-0 mt-2" />}
+              {!n.read && <div className="w-2 h-2 rounded-full bg-brand-400 flex-shrink-0 mt-2" />}
             </div>
           ))
         )}

@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import Icono from "@/components/Icono";
 
 interface Incident {
   _id: string;
@@ -67,11 +68,11 @@ export default function IncidentsPage() {
             href="/api/export"
             className="bg-gray-700 text-gray-200 px-3 py-2 rounded-lg hover:bg-gray-600 transition text-sm"
           >
-            📥 CSV
+            CSV
           </a>
           <Link
             href="/incidents/new"
-            className="bg-emerald-600 text-white px-4 py-2 rounded-lg hover:bg-emerald-700 transition text-sm font-medium"
+            className="bg-brand-600 text-white px-4 py-2 rounded-lg hover:bg-brand-700 transition text-sm font-medium"
           >
             + Nueva
           </Link>
@@ -105,7 +106,7 @@ export default function IncidentsPage() {
 
       {incidents.length === 0 ? (
         <div className="text-center py-20 bg-gray-800 rounded-xl border border-gray-700">
-          <div className="text-6xl mb-4">🛡️</div>
+          <div className="text-6xl mb-4"><Icono e="🛡️" className="w-12 h-12 inline-block mb-4" /></div>
           <p className="text-gray-400 text-lg">Sin incidencias</p>
         </div>
       ) : (
@@ -125,7 +126,7 @@ export default function IncidentsPage() {
               {incidents.map((inc) => (
                 <tr key={inc._id} className="hover:bg-gray-700/50 cursor-pointer" onClick={() => window.location.href = `/incidents/${inc._id}`}>
                   <td className="px-5 py-3 text-sm font-medium text-gray-100">
-                    <Link href={`/incidents/${inc._id}`} className="hover:text-emerald-400 transition">
+                    <Link href={`/incidents/${inc._id}`} className="hover:text-brand-400 transition">
                       {inc.title}
                     </Link>
                   </td>

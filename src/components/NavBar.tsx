@@ -46,7 +46,7 @@ export default function NavBar() {
     <nav className="bg-gray-800 border-b border-gray-700 sticky top-0 z-50">
       <div className="max-w-7xl mx-auto px-4 h-14 flex items-center justify-between">
         <div className="flex items-center gap-4">
-          <Link href="/" className="text-lg font-bold text-emerald-400 flex items-center gap-1.5">
+          <Link href="/" className="text-lg font-bold text-brand-400 flex items-center gap-1.5">
             <HiServerStack className="w-5 h-5" /> OpsBoard
           </Link>
           <div className="hidden lg:flex items-center gap-1 text-sm ml-2">
@@ -58,7 +58,7 @@ export default function NavBar() {
                   key={link.href}
                   href={link.href}
                   className={`flex items-center gap-1 px-2 py-1.5 rounded-md transition ${
-                    isActive ? "text-emerald-400 bg-gray-700/50" : "text-gray-400 hover:text-emerald-400 hover:bg-gray-700/30"
+                    isActive ? "text-brand-400 bg-gray-700/50" : "text-gray-400 hover:text-brand-400 hover:bg-gray-700/30"
                   }`}
                 >
                   <Icon className="w-3.5 h-3.5" />
@@ -70,7 +70,7 @@ export default function NavBar() {
         </div>
 
         <div className="flex items-center gap-3 text-sm">
-          <Link href="/notifications" className="relative text-gray-400 hover:text-emerald-400 transition">
+          <Link href="/notifications" className="relative text-gray-400 hover:text-brand-400 transition">
             <HiBell className="w-5 h-5" />
             {unreadCount > 0 && (
               <span className="absolute -top-1 -right-1 bg-red-500 text-white text-[10px] font-bold w-4 h-4 rounded-full flex items-center justify-center">
@@ -78,11 +78,11 @@ export default function NavBar() {
               </span>
             )}
           </Link>
-          <Link href="/settings" className="text-gray-400 hover:text-emerald-400 transition hidden sm:block">
+          <Link href="/settings" className="text-gray-400 hover:text-brand-400 transition hidden sm:block">
             <HiCog6Tooth className="w-5 h-5" />
           </Link>
           {user?.role === "admin" && (
-            <Link href="/admin" className="text-gray-400 hover:text-emerald-400 transition hidden sm:block">
+            <Link href="/admin" className="text-gray-400 hover:text-brand-400 transition hidden sm:block">
               <HiWrench className="w-5 h-5" />
             </Link>
           )}
@@ -105,7 +105,7 @@ export default function NavBar() {
                 href={link.href}
                 onClick={() => setMobileOpen(false)}
                 className={`flex items-center gap-2 px-3 py-2 rounded-lg text-sm transition ${
-                  isActive ? "text-emerald-400 bg-gray-700" : "text-gray-300 hover:bg-gray-700"
+                  isActive ? "text-brand-400 bg-gray-700" : "text-gray-300 hover:bg-gray-700"
                 }`}
               >
                 <Icon className="w-4 h-4" /> {link.label}

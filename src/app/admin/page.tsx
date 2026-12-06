@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Icono from "@/components/Icono";
 
 interface Stats {
   totalIncidents: number;
@@ -17,7 +18,7 @@ export default function AdminDashboard() {
 
   useEffect(() => { fetch("/api/admin/stats").then((r) => r.json()).then(setStats); }, []);
 
-  if (!stats) return <div className="flex items-center justify-center min-h-[40vh]"><div className="animate-spin w-8 h-8 border-4 border-emerald-500 border-t-transparent rounded-full" /></div>;
+  if (!stats) return <div className="flex items-center justify-center min-h-[40vh]"><div className="animate-spin w-8 h-8 border-4 border-brand-500 border-t-transparent rounded-full" /></div>;
 
   const sevColors: Record<string, string> = { critical: "bg-red-500", high: "bg-orange-500", medium: "bg-yellow-500", low: "bg-green-500" };
   const statusColors: Record<string, string> = { open: "bg-red-900 text-red-300", in_progress: "bg-yellow-900 text-yellow-300", resolved: "bg-green-900 text-green-300", closed: "bg-gray-700 text-gray-300" };
@@ -27,7 +28,7 @@ export default function AdminDashboard() {
     { label: "Total Incidencias", value: stats.totalIncidents, icon: "🔴", color: "bg-gray-800 border-gray-700" },
     { label: "Abiertas", value: stats.openCount, icon: "⚠️", color: "bg-gray-800 border-red-800" },
     { label: "Críticas", value: stats.bySeverity?.critical || 0, icon: "🚨", color: "bg-gray-800 border-orange-800" },
-    { label: "Usuarios", value: stats.totalUsers, icon: "👥", color: "bg-gray-800 border-emerald-800" },
+    { label: "Usuarios", value: stats.totalUsers, icon: "👥", color: "bg-gray-800 border-brand-800" },
   ];
 
   return (
@@ -37,7 +38,7 @@ export default function AdminDashboard() {
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
         {kpis.map((kpi) => (
           <div key={kpi.label} className={`rounded-xl p-5 border ${kpi.color}`}>
-            <div className="text-2xl mb-1">{kpi.icon}</div>
+            <Icono e={kpi.icon} className="w-6 h-6 mb-2 text-brand-400" />
             <p className="text-3xl font-bold text-white">{kpi.value}</p>
             <p className="text-sm text-gray-400">{kpi.label}</p>
           </div>
@@ -84,7 +85,7 @@ export default function AdminDashboard() {
                 <div className="flex items-center gap-2">
                   <span className="font-bold text-white">{count}</span>
                   <div className="w-20 h-2 bg-gray-700 rounded-full overflow-hidden">
-                    <div className="h-full rounded-full bg-emerald-500" style={{ width: `${Math.min(100, (count / stats.totalIncidents) * 100)}%` }} />
+                    <div className="h-full rounded-full bg-brand-500" style={{ width: `${Math.min(100, (count / stats.totalIncidents) * 100)}%` }} />
                   </div>
                 </div>
               </div>

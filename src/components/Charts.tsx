@@ -81,7 +81,7 @@ export function AreaChart({ data }: { data: AreaData[] }) {
           {
             label: "Total",
             data: data.map((d) => d.total),
-            backgroundColor: "#6366f1",
+            backgroundColor: "#d3ad56",
             borderRadius: 4,
           },
           {
@@ -117,12 +117,12 @@ export function TrendChart({ data }: { data: DayData[] }) {
           {
             label: "Incidencias",
             data: data.map((d) => d.count),
-            borderColor: "#10b981",
+            borderColor: "#c8992d",
             backgroundColor: "rgba(16, 185, 129, 0.1)",
             fill: true,
             tension: 0.3,
             pointRadius: 4,
-            pointBackgroundColor: "#10b981",
+            pointBackgroundColor: "#c8992d",
           },
         ],
       }}

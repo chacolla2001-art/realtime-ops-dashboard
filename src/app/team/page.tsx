@@ -32,7 +32,7 @@ export default function TeamPage() {
   }, []);
 
   if (loading) {
-    return <div className="flex items-center justify-center min-h-[50vh]"><div className="animate-spin w-8 h-8 border-4 border-emerald-500 border-t-transparent rounded-full" /></div>;
+    return <div className="flex items-center justify-center min-h-[50vh]"><div className="animate-spin w-8 h-8 border-4 border-brand-500 border-t-transparent rounded-full" /></div>;
   }
 
   const medalColors = ["text-yellow-400", "text-gray-300", "text-orange-400"];
@@ -40,7 +40,7 @@ export default function TeamPage() {
   return (
     <div className="max-w-6xl mx-auto px-4 py-8">
       <div className="flex items-center gap-3 mb-6">
-        <HiUserGroup className="w-6 h-6 text-emerald-400" />
+        <HiUserGroup className="w-6 h-6 text-brand-400" />
         <h1 className="text-2xl font-bold text-white">Rendimiento del Equipo</h1>
       </div>
 
@@ -72,7 +72,7 @@ export default function TeamPage() {
           data={{
             labels: members.map((m) => m.name.split(" ")[0]),
             datasets: [
-              { label: "Asignadas", data: members.map((m) => m.totalAssigned), backgroundColor: "#6366f1", borderRadius: 4 },
+              { label: "Asignadas", data: members.map((m) => m.totalAssigned), backgroundColor: "#d3ad56", borderRadius: 4 },
               { label: "Resueltas", data: members.map((m) => m.resolved), backgroundColor: "#22c55e", borderRadius: 4 },
               { label: "Pendientes", data: members.map((m) => m.open), backgroundColor: "#ef4444", borderRadius: 4 },
             ],
@@ -108,7 +108,7 @@ export default function TeamPage() {
                 <td className="px-5 py-3 text-sm font-bold text-gray-500">{i + 1}</td>
                 <td className="px-5 py-3">
                   <div className="flex items-center gap-3">
-                    <div className="w-8 h-8 rounded-full bg-emerald-600 flex items-center justify-center text-white font-bold text-xs">
+                    <div className="w-8 h-8 rounded-full bg-brand-600 flex items-center justify-center text-white font-bold text-xs">
                       {m.name.charAt(0)}
                     </div>
                     <span className="text-sm font-medium text-gray-100">{m.name}</span>

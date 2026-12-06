@@ -30,7 +30,7 @@ export default function ReportsPage() {
   }, []);
 
   if (loading) {
-    return <div className="flex items-center justify-center min-h-[50vh]"><div className="animate-spin w-8 h-8 border-4 border-emerald-500 border-t-transparent rounded-full" /></div>;
+    return <div className="flex items-center justify-center min-h-[50vh]"><div className="animate-spin w-8 h-8 border-4 border-brand-500 border-t-transparent rounded-full" /></div>;
   }
 
   const now = new Date();
@@ -63,7 +63,7 @@ export default function ReportsPage() {
     <div className="max-w-6xl mx-auto px-4 py-8">
       <div className="flex items-center justify-between mb-6">
         <div className="flex items-center gap-3">
-          <HiDocumentText className="w-6 h-6 text-emerald-400" />
+          <HiDocumentText className="w-6 h-6 text-brand-400" />
           <h1 className="text-2xl font-bold text-white">Reportes</h1>
         </div>
         <a
@@ -110,7 +110,7 @@ export default function ReportsPage() {
             data={{
               labels: sevs.map((s) => sevLabels[s]),
               datasets: [
-                { label: "Este Mes", data: thisMonthBySev, backgroundColor: "#6366f1", borderRadius: 4 },
+                { label: "Este Mes", data: thisMonthBySev, backgroundColor: "#d3ad56", borderRadius: 4 },
                 { label: "Mes Anterior", data: lastMonthBySev, backgroundColor: "#374151", borderRadius: 4 },
               ],
             }}
@@ -138,7 +138,7 @@ export default function ReportsPage() {
                     <span className="text-sm font-bold text-white">{count}</span>
                   </div>
                   <div className="w-full h-2 bg-gray-700 rounded-full overflow-hidden">
-                    <div className="h-full rounded-full bg-emerald-500" style={{ width: `${Math.min(100, (count / incidents.length) * 100)}%` }} />
+                    <div className="h-full rounded-full bg-brand-500" style={{ width: `${Math.min(100, (count / incidents.length) * 100)}%` }} />
                   </div>
                 </div>
               </div>

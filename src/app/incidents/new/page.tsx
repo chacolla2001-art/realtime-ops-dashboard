@@ -47,7 +47,7 @@ export default function NewIncidentPage() {
           <input
             name="title"
             required
-            className="w-full bg-gray-900 border border-gray-700 text-gray-100 rounded-lg px-3 py-2 text-sm focus:ring-2 focus:ring-emerald-500 outline-none"
+            className="w-full bg-gray-900 border border-gray-700 text-gray-100 rounded-lg px-3 py-2 text-sm focus:ring-2 focus:ring-brand-500 outline-none"
             placeholder="Descripción breve de la incidencia"
           />
         </div>
@@ -57,7 +57,7 @@ export default function NewIncidentPage() {
           <textarea
             name="description"
             rows={4}
-            className="w-full bg-gray-900 border border-gray-700 text-gray-100 rounded-lg px-3 py-2 text-sm focus:ring-2 focus:ring-emerald-500 outline-none resize-y"
+            className="w-full bg-gray-900 border border-gray-700 text-gray-100 rounded-lg px-3 py-2 text-sm focus:ring-2 focus:ring-brand-500 outline-none resize-y"
             placeholder="Detalles de la incidencia..."
           />
         </div>
@@ -68,7 +68,7 @@ export default function NewIncidentPage() {
             <select
               name="area"
               required
-              className="w-full bg-gray-900 border border-gray-700 text-gray-100 rounded-lg px-3 py-2 text-sm focus:ring-2 focus:ring-emerald-500 outline-none"
+              className="w-full bg-gray-900 border border-gray-700 text-gray-100 rounded-lg px-3 py-2 text-sm focus:ring-2 focus:ring-brand-500 outline-none"
             >
               <option value="">Seleccionar</option>
               <option value="Infraestructura">Infraestructura</option>
@@ -83,7 +83,7 @@ export default function NewIncidentPage() {
             <label className="block text-sm font-medium text-gray-300 mb-1">Severidad</label>
             <select
               name="severity"
-              className="w-full bg-gray-900 border border-gray-700 text-gray-100 rounded-lg px-3 py-2 text-sm focus:ring-2 focus:ring-emerald-500 outline-none"
+              className="w-full bg-gray-900 border border-gray-700 text-gray-100 rounded-lg px-3 py-2 text-sm focus:ring-2 focus:ring-brand-500 outline-none"
             >
               <option value="low">Baja</option>
               <option value="medium" selected>Media</option>
@@ -97,7 +97,7 @@ export default function NewIncidentPage() {
           <label className="block text-sm font-medium text-gray-300 mb-1">Asignado a</label>
           <input
             name="assignedTo"
-            className="w-full bg-gray-900 border border-gray-700 text-gray-100 rounded-lg px-3 py-2 text-sm focus:ring-2 focus:ring-emerald-500 outline-none"
+            className="w-full bg-gray-900 border border-gray-700 text-gray-100 rounded-lg px-3 py-2 text-sm focus:ring-2 focus:ring-brand-500 outline-none"
             placeholder="Nombre del responsable"
           />
         </div>
@@ -106,7 +106,7 @@ export default function NewIncidentPage() {
           <button
             type="submit"
             disabled={saving}
-            className="bg-emerald-600 text-white px-6 py-2.5 rounded-lg hover:bg-emerald-700 transition text-sm font-medium disabled:opacity-50"
+            className="bg-brand-600 text-white px-6 py-2.5 rounded-lg hover:bg-brand-700 transition text-sm font-medium disabled:opacity-50"
           >
             {saving ? "Registrando..." : "Registrar Incidencia"}
           </button>

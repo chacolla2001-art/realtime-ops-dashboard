@@ -20,8 +20,8 @@ export default function UserMenu() {
   if (!user) {
     return (
       <div className="flex gap-2 text-sm">
-        <Link href="/login" className="text-gray-300 hover:text-emerald-400 transition">Iniciar Sesión</Link>
-        <Link href="/register" className="bg-emerald-600 text-white px-3 py-1 rounded-lg hover:bg-emerald-700 transition">Registro</Link>
+        <Link href="/login" className="text-gray-300 hover:text-brand-400 transition">Iniciar Sesión</Link>
+        <Link href="/register" className="bg-brand-600 text-white px-3 py-1 rounded-lg hover:bg-brand-700 transition">Registro</Link>
       </div>
     );
   }
@@ -29,7 +29,7 @@ export default function UserMenu() {
   return (
     <div ref={ref} className="relative">
       <button onClick={() => setOpen(!open)} className="flex items-center gap-2 text-sm">
-        <div className="w-8 h-8 rounded-full bg-emerald-600 flex items-center justify-center text-white font-bold text-xs">
+        <div className="w-8 h-8 rounded-full bg-brand-600 flex items-center justify-center text-white font-bold text-xs">
           {user.name.charAt(0).toUpperCase()}
         </div>
         <span className="text-gray-300 hidden sm:block">{user.name}</span>
@@ -39,7 +39,7 @@ export default function UserMenu() {
           <div className="px-3 py-2 border-b border-gray-700">
             <p className="text-sm font-medium text-white">{user.name}</p>
             <p className="text-xs text-gray-400">{user.email}</p>
-            <span className="text-[10px] bg-emerald-900 text-emerald-300 px-1.5 py-0.5 rounded-full uppercase font-bold">{user.role}</span>
+            <span className="text-[10px] bg-brand-900 text-brand-300 px-1.5 py-0.5 rounded-full uppercase font-bold">{user.role}</span>
           </div>
           {user.role === "admin" && (
             <Link href="/admin" className="block px-3 py-2 text-sm text-gray-300 hover:bg-gray-700" onClick={() => setOpen(false)}>Panel Admin</Link>

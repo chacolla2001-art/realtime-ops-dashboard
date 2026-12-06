@@ -38,7 +38,7 @@ export default function ActivityPage() {
   }, []);
 
   if (loading) {
-    return <div className="flex items-center justify-center min-h-[50vh]"><div className="animate-spin w-8 h-8 border-4 border-emerald-500 border-t-transparent rounded-full" /></div>;
+    return <div className="flex items-center justify-center min-h-[50vh]"><div className="animate-spin w-8 h-8 border-4 border-brand-500 border-t-transparent rounded-full" /></div>;
   }
 
   const users = [...new Set(activities.map((a) => a.user).filter(Boolean))];
@@ -52,7 +52,7 @@ export default function ActivityPage() {
   return (
     <div className="max-w-4xl mx-auto px-4 py-8">
       <div className="flex items-center gap-3 mb-6">
-        <HiClipboardDocumentList className="w-6 h-6 text-emerald-400" />
+        <HiClipboardDocumentList className="w-6 h-6 text-brand-400" />
         <h1 className="text-2xl font-bold text-white">Registro de Actividad</h1>
       </div>
 

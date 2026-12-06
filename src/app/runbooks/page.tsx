@@ -31,13 +31,13 @@ export default function RunbooksPage() {
   }, []);
 
   if (loading) {
-    return <div className="flex items-center justify-center min-h-[50vh]"><div className="animate-spin w-8 h-8 border-4 border-emerald-500 border-t-transparent rounded-full" /></div>;
+    return <div className="flex items-center justify-center min-h-[50vh]"><div className="animate-spin w-8 h-8 border-4 border-brand-500 border-t-transparent rounded-full" /></div>;
   }
 
   return (
     <div className="max-w-4xl mx-auto px-4 py-8">
       <div className="flex items-center gap-3 mb-6">
-        <HiBookOpen className="w-6 h-6 text-emerald-400" />
+        <HiBookOpen className="w-6 h-6 text-brand-400" />
         <h1 className="text-2xl font-bold text-white">Runbooks</h1>
       </div>
 
@@ -53,7 +53,7 @@ export default function RunbooksPage() {
               className="w-full flex items-center justify-between p-5 text-left hover:bg-gray-700/50 transition"
             >
               <div className="flex items-center gap-4 flex-1">
-                <HiBookOpen className="w-5 h-5 text-emerald-400 flex-shrink-0" />
+                <HiBookOpen className="w-5 h-5 text-brand-400 flex-shrink-0" />
                 <div>
                   <h3 className="text-sm font-medium text-white">{rb.title}</h3>
                   <div className="flex items-center gap-3 mt-1">
@@ -80,7 +80,7 @@ export default function RunbooksPage() {
                 <ol className="space-y-2">
                   {rb.steps.map((step, i) => (
                     <li key={i} className="flex items-start gap-3">
-                      <span className="flex-shrink-0 w-6 h-6 rounded-full bg-gray-700 flex items-center justify-center text-xs font-bold text-emerald-400">
+                      <span className="flex-shrink-0 w-6 h-6 rounded-full bg-gray-700 flex items-center justify-center text-xs font-bold text-brand-400">
                         {i + 1}
                       </span>
                       <p className="text-sm text-gray-300 pt-0.5">{step}</p>
